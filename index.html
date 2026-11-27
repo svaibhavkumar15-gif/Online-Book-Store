@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find your next favorite read at Paper & Pages, a friendly online bookstore.">
+  <title>Paper &amp; Pages | Your next favorite read</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Paper and Pages home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>paper<span class="brand-amp">&amp;</span>pages</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="primary-menu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#books">Books</a>
+        <a class="nav-link" href="#categories">Categories</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+
+      <a class="cart-button" href="#books" aria-label="Shopping cart, 0 items">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> A little something for every reader</span>
+          <h1>Find your next <span>favorite</span> read.</h1>
+          <p>Good stories, bright ideas, and new perspectives are just a page away. Settle in and find a book that feels like yours.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#books">Explore books <span aria-hidden="true">&rarr;</span></a>
+            <a class="text-link" href="#categories">Browse categories</a>
+          </div>
+          <div class="reader-note">
+            <div class="reader-avatars" aria-hidden="true"><span>J</span><span>M</span><span>A</span></div>
+            <p><strong>A happy place for book lovers</strong><br>Find a story worth sharing.</p>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="A cozy stack of books" role="img">
+          <div class="art-sun"></div>
+          <div class="art-sparkle sparkle-one">✦</div>
+          <div class="art-sparkle sparkle-two">✳</div>
+          <div class="book-stack">
+            <div class="stack-book stack-book-back"><span>THE ART OF SLOW LIVING</span></div>
+            <div class="stack-book stack-book-middle"><span>WILD<br>WORLDS</span><small>A collection of stories</small></div>
+            <div class="stack-book stack-book-front"><span>Make room<br>for wonder</span><small>NOTES ON THE EVERYDAY</small></div>
+          </div>
+          <div class="art-caption"><span class="caption-line"></span> Your next chapter starts here</div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>Curated with care</span><span class="hero-bottom-divider"></span><span>Delivered to your door</span><span class="hero-bottom-divider"></span><span>Made for curious minds</span>
+      </div>
+    </section>
+
+    <section class="books-section section-pad" id="books">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">The good stuff</span>
+            <h2>Books to fall into<span class="heading-period">.</span></h2>
+            <p class="section-intro">A few reader favorites to get you started.</p>
+          </div>
+          <a class="text-link desktop-link" href="#categories">Find your kind of story <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="book-tools">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <span class="visually-hidden">Search books by title</span>
+            <input id="book-search" type="search" placeholder="Search by book title..." autocomplete="off">
+          </label>
+          <div class="filter-list" role="group" aria-label="Filter books by category">
+            <button class="filter-chip selected" type="button" data-filter="All">All books</button>
+            <button class="filter-chip" type="button" data-filter="Fiction">Fiction</button>
+            <button class="filter-chip" type="button" data-filter="Science">Science</button>
+            <button class="filter-chip" type="button" data-filter="Technology">Technology</button>
+            <button class="filter-chip" type="button" data-filter="Biography">Biography</button>
+          </div>
+        </div>
+
+        <div class="book-grid" id="book-grid">
+          <article class="book-card" data-category="Fiction" data-title="The Midnight Library">
+            <div class="book-cover cover-midnight">
+              <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A stack of books in warm evening light" loading="lazy">
+              <span class="cover-tag">Reader favorite</span>
+              <span class="cover-title cover-title-light">THE<br>MIDNIGHT<br>LIBRARY</span>
+              <span class="cover-author">MATT HAIG</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Fiction</span><h3>The Midnight Library</h3><p class="book-author">Matt Haig</p></div>
+              <div class="book-purchase"><span class="book-price">$16.99</span><button class="add-button" type="button" aria-label="Add The Midnight Library to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Science" data-title="A Brief History of Time">
+            <div class="book-cover cover-cosmos">
+              <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A bright galaxy scattered with stars" loading="lazy">
+              <span class="cover-title cover-title-light">A BRIEF<br>HISTORY<br>OF TIME</span>
+              <span class="cover-author">STEPHEN HAWKING</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Science</span><h3>A Brief History of Time</h3><p class="book-author">Stephen Hawking</p></div>
+              <div class="book-purchase"><span class="book-price">$18.50</span><button class="add-button" type="button" aria-label="Add A Brief History of Time to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Technology" data-title="The Creative Act">
+            <div class="book-cover cover-creative">
+              <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Books arranged together on a shelf" loading="lazy">
+              <span class="cover-title cover-title-dark">THE<br>CREATIVE<br>ACT</span>
+              <span class="cover-subtitle">A WAY OF BEING</span>
+              <span class="cover-author">RICK RUBIN</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Technology</span><h3>The Creative Act</h3><p class="book-author">Rick Rubin</p></div>
+              <div class="book-purchase"><span class="book-price">$21.00</span><button class="add-button" type="button" aria-label="Add The Creative Act to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Biography" data-title="Becoming">
+            <div class="book-cover cover-becoming">
+              <img src="https://images.unsplash.com/photo-151968233194?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A sunlit landscape beneath a pale sky" loading="lazy">
+              <span class="cover-title cover-title-dark">BECOMING</span>
+              <span class="cover-author">MICHELLE OBAMA</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Biography</span><h3>Becoming</h3><p class="book-author">Michelle Obama</p></div>
+              <div class="book-purchase"><span class="book-price">$19.99</span><button class="add-button" type="button" aria-label="Add Becoming to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Fiction" data-title="Where the Crawdads Sing">
+            <div class="book-cover cover-crawdads">
+              <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Golden light over a quiet field" loading="lazy">
+              <span class="cover-title cover-title-light">WHERE THE<br>CRAWDADS<br>SING</span>
+              <span class="cover-author">DELIA OWENS</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Fiction</span><h3>Where the Crawdads Sing</h3><p class="book-author">Delia Owens</p></div>
+              <div class="book-purchase"><span class="book-price">$15.75</span><button class="add-button" type="button" aria-label="Add Where the Crawdads Sing to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Science" data-title="The Hidden Life of Trees">
+            <div class="book-cover cover-trees">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Tall trees in a quiet forest" loading="lazy">
+              <span class="cover-title cover-title-light">THE HIDDEN<br>LIFE OF<br>TREES</span>
+              <span class="cover-author">PETER WOHLLEBEN</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Science</span><h3>The Hidden Life of Trees</h3><p class="book-author">Peter Wohlleben</p></div>
+              <div class="book-purchase"><span class="book-price">$17.25</span><button class="add-button" type="button" aria-label="Add The Hidden Life of Trees to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Technology" data-title="The Design of Everyday Things">
+            <div class="book-cover cover-design">
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A thoughtfully designed modern workspace" loading="lazy">
+              <span class="cover-title cover-title-dark">THE DESIGN<br>OF EVERYDAY<br>THINGS</span>
+              <span class="cover-author">DON NORMAN</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Technology</span><h3>The Design of Everyday Things</h3><p class="book-author">Don Norman</p></div>
+              <div class="book-purchase"><span class="book-price">$24.00</span><button class="add-button" type="button" aria-label="Add The Design of Everyday Things to cart">+</button></div>
+            </div>
+          </article>
+
+          <article class="book-card" data-category="Biography" data-title="Educated">
+            <div class="book-cover cover-educated">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A mountain landscape in the early morning" loading="lazy">
+              <span class="cover-title cover-title-light">EDUCATED</span>
+              <span class="cover-subtitle">A MEMOIR</span>
+              <span class="cover-author">TARA WESTOVER</span>
+            </div>
+            <div class="book-info">
+              <div><span class="book-category">Biography</span><h3>Educated</h3><p class="book-author">Tara Westover</p></div>
+              <div class="book-purchase"><span class="book-price">$18.25</span><button class="add-button" type="button" aria-label="Add Educated to cart">+</button></div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No books found. Try another title or category.</p>
+      </div>
+    </section>
+
+    <section class="categories-section section-pad" id="categories">
+      <div class="container">
+        <div class="section-heading categories-heading">
+          <div>
+            <span class="eyebrow">A shelf for every mood</span>
+            <h2>What are you in the mood for<span class="heading-period">?</span></h2>
+          </div>
+          <p class="categories-side-note">Pick a path and we'll help you find a new favorite.</p>
+        </div>
+        <div class="category-grid">
+          <button class="category-card category-fiction" type="button" data-category-link="Fiction">
+            <span class="category-icon" aria-hidden="true">01</span><span class="category-card-title">Fiction</span><span class="category-card-note">Stories that stay with you</span><span class="category-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+          <button class="category-card category-science" type="button" data-category-link="Science">
+            <span class="category-icon" aria-hidden="true">02</span><span class="category-card-title">Science</span><span class="category-card-note">Big questions, bright ideas</span><span class="category-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+          <button class="category-card category-technology" type="button" data-category-link="Technology">
+            <span class="category-icon" aria-hidden="true">03</span><span class="category-card-title">Technology</span><span class="category-card-note">Ideas shaping tomorrow</span><span class="category-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+          <button class="category-card category-biography" type="button" data-category-link="Biography">
+            <span class="category-icon" aria-hidden="true">04</span><span class="category-card-title">Biography</span><span class="category-card-note">Remarkable lives, honestly told</span><span class="category-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <span class="eyebrow">We're all ears</span>
+          <h2>Need a little<br>help finding a book<span class="heading-period">?</span></h2>
+          <p>Tell us what you love to read. Our friendly team is always happy to point you in the right direction.</p>
+          <a class="contact-email" href="mailto:hello@paperandpages.example">hello@paperandpages.example <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" placeholder="e.g. Alex Morgan" required minlength="2">
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Email address</label>
+            <input id="contact-email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-message">What can we help with?</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="I'm looking for a book about..." required minlength="10"></textarea>
+          </div>
+          <button class="button button-primary form-submit" type="submit">Send us a note <span aria-hidden="true">&rarr;</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">P</span><span>paper<span class="brand-amp">&amp;</span>pages</span></a>
+      <p>A good book makes a good day.</p>
+      <a href="#home" class="back-to-top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      <span class="copyright">&copy; 2025 Paper &amp; Pages</span>
+    </div>
+  </footer>
+</body>
+</html>
